@@ -1,41 +1,158 @@
-# Responsive Themed Content Cards UI
+# 📚 Book Finder
 
-A modern, responsive web interface featuring categorized content cards with light/dark theme toggle and search functionality.
-
----
-
-
+A modern, responsive web application for exploring and filtering books using a categorized content card layout. Includes dark/light theme toggle, real-time search, and a clean user interface built with HTML, CSS, and JavaScript — powered by **Vite** for a fast development experience.
 
 ---
 
-## Overview
+## 🚀 Live Preview
 
-This project implements a clean and user-friendly UI for displaying categorized content cards. It supports toggling between light and dark themes, horizontal scrolling for category navigation, and a search form to filter content. The layout is fully responsive, adapting seamlessly to desktop, tablet, and mobile screen sizes.
-
-The design focuses on accessibility, smooth user interactions, and a visually appealing presentation of content.
-
----
-
-## Features
-
-- **Light and Dark Mode:** Easily switch between two visually distinct themes for better accessibility and user preference.  
-- **Category Navigation:** Horizontally scrollable category buttons with smooth scrolling and custom scrollbar styling on supported browsers.  
-- **Search Functionality:** A centered search input with a styled button to filter content dynamically.  
-- **Responsive Grid Layout:** Content cards arranged in a flexible grid that adjusts the number of columns based on screen size.  
-- **Interactive Cards:** Cards feature hover effects that elevate the card visually, improving user engagement.  
-- **Fallback for Missing Images:** Cards without cover images display a styled placeholder.  
-- **Smooth Transitions:** Theme changes and hover effects use CSS transitions for a polished user experience.  
+🌐 [View Live Project](https://book-ffinder.netlify.app/)  
+📦 [GitHub Repository](https://github.com/Nikhilks2002/Book-Finder)
 
 ---
 
-## Technologies Used
+## 🎥 Demo
 
-- **CSS3:** For styling, layout, and responsive design.  
-- **Flexbox & CSS Grid:** To create flexible and adaptive layouts.  
-- **Media Queries:** To ensure usability across various device sizes.  
-- **Custom Scrollbars:** Styled scrollbars for category navigation on WebKit browsers and Firefox.  
+▶️ [Watch Demo Video](https://drive.google.com/file/d/1eUg4InoWFNf4zN8zOk5OHQhGGtb13-EN/view?usp=sharing)
 
 ---
 
+## 📌 Overview
 
+**Book Finder** offers a clean and accessible UI designed for discovering and filtering books visually. The interface is responsive, interactive, and adaptable to different screen sizes. Key features include:
 
+- Light/Dark theme toggle  
+- Horizontally scrollable category navigation  
+- Live search filtering  
+- Responsive card grid layout  
+- Smooth hover effects and transitions  
+- Fallback support for missing images
+
+---
+
+## ✨ Features
+
+- 🌓 **Light & Dark Mode Toggle**  
+  Instantly switch between themes for better accessibility and user preference.
+
+- 📂 **Category Navigation**  
+  Horizontally scrollable categories with custom scrollbars and smooth interaction.
+
+- 🔍 **Live Search**  
+  Dynamically filter books by title or keywords.
+
+- 📐 **Responsive Grid Layout**  
+  CSS Grid and Flexbox combine for a layout that adapts to all screen sizes.
+
+- 🖱️ **Interactive Cards**  
+  Subtle hover animations and fallback image support for a polished experience.
+
+- ⚡ **Powered by Vite**  
+  Lightning-fast development server and modern build tools.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Vite** – Fast, modern frontend tooling  
+- **HTML5** – Semantic markup for accessibility  
+- **CSS3** – Custom styling, transitions, and layout  
+- **Flexbox & CSS Grid** – Responsive layout techniques  
+- **JavaScript (Vanilla)** – Theme toggle, filtering, and UI logic  
+- **ESLint** – Code linting and quality enforcement
+
+---
+
+## 📦 Setup Instructions
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Nikhilks2002/Book-Finder.git
+cd Book-Finder
+````
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the Development Server
+
+```bash
+npm run dev
+```
+
+> Visit [http://localhost:5173](http://localhost:5173) in your browser.
+
+### 4. Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+## 📁 Folder Structure
+
+```
+Book-Finder/
+├── node_modules/             # Project dependencies
+├── public/                   # Static public assets
+├── src/                      # Source code
+├── index.html                # HTML entry point
+├── package.json              # Project metadata & scripts
+├── package-lock.json         # Dependency lock file
+├── vite.config.js            # Vite configuration
+├── eslint.config.js          # ESLint rules
+└── README.md                 # Project documentation
+```
+
+---
+
+## 🤖 AI Assistance
+
+This project was developed with the support of AI (ChatGPT) for brainstorming, structure, and documentation. Specific contributions included:
+
+* 🧠 Blueprinting the initial UI/UX design and layout structure
+* 🎨 Suggestions for responsive design using CSS Grid and Flexbox
+* 🌗 Guidance on implementing a theme toggle with smooth transitions
+* 🧹 Recommendations for semantic HTML and accessibility best practices
+* 📝 Generating and refining this README structure and content
+
+AI was used as a collaborative assistant to accelerate development and improve overall quality, with all final decisions and code authored by the developer.
+
+---
+
+## ✍️ Author
+
+**Nikhil Kumar Singh**
+🔗 [GitHub Profile](https://github.com/Nikhilks2002)
+
+---
+
+## 🧾 License
+
+This project is licensed under the [MIT License](LICENSE).
+
+---
+
+## 🤝 Contributing
+
+Pull requests and contributions are welcome!
+Feel free to fork the project and submit your improvements.
+
+---
+
+## 📌 To-Do
+
+* [ ] Integrate real book data using an API (e.g., Google Books API)
+* [ ] Add pagination or infinite scrolling
+* [ ] Complete category filtering logic
+* [ ] Add component or unit tests
+* [ ] Polish mobile UI further
+
+---
+
+```
