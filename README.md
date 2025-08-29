@@ -154,5 +154,3 @@ Feel free to fork the project and submit your improvements.
 * [ ] Polish mobile UI further
 
 ---
-
-```
